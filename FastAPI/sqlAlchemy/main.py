@@ -19,6 +19,7 @@ def get_db():
     finally :
         db.close()
 
+#post api create
 @app.post("/users")
 def create_user(user: UserCreate, db:Session = Depends(get_db)):
     new_user = User(
